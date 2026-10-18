@@ -1,6 +1,4 @@
 <h1 align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=150&repeat=false&duration=1400&pause=200&color=ffffff&center=true&multiline=true&width=1920&height=380&lines=Hello+there+!;+I'm+Meet+Bajaj" alt="Hello there! I'm Meet Bajaj" /> <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=25&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&height=70&lines=Full-Stack+Developer;MERN+%7C+Next.js+%7C+NestJS;Data+Structures+%26+Algorithms+Enthusiast;Building+Ideas+Into+Digital+Experiences;Always+Learning.+Always+Building." alt="Full-Stack Developer | MERN | Next.js | NestJS" /> </h1>
-
-
 ## <p> <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="50px" alt="About Me"> About Me</p>
 
 <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="250" alt="Coding animation" />
